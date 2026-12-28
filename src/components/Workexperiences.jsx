@@ -25,14 +25,12 @@ const experiences = [
     ],
   },
   {
-    role: 'Senior Software Engineer',
+    role: 'Lead Software Engineer',
     company: 'StarHub Ltd. · Singapore',
     period: 'Nov 2019 – Apr 2020',
     bullets: [
-      'Owned end-to-end development lifecycle for StarHub GO video streaming platform serving 500,000+ subscribers across iOS, Android, Web, and Set-Top Box (STB) applications.',
-      'Managed VM infrastructure on Blade Servers with Hyper-V and EqualLogic storage, maintaining 99.5% uptime for live TV channel streaming services.',
-      'Integrated Singapore Exchange (SGX) stock market data feeds into StarHub IPTV, enabling real-time financial content delivery to 200,000+ IPTV households.',
-      'Coordinated with cross-functional stakeholders to prioritize sprint backlogs and manage BAU operations, consistently delivering milestones on schedule.',
+      'Designed and built a Singapore Exchange (SGX) stock market API platform for downstream consumers, a REST API backed by Databricks for historical data queries, alongside a Kafka subscriber SDK (Java, Python) published via AWS CodeArtifact, giving internal and partner teams flexible integration options depending on their latency and data-access needs.',
+      'Coordinated cross-functional sprint planning and backlog prioritization with product, content, and operations stakeholders, while managing BAU (business-as-usual) support and incident resolution, consistently delivering releases on schedule.',
     ],
   },
   {
@@ -50,7 +48,7 @@ const experiences = [
   {
     role: 'Software Engineer',
     company: 'JOS Pte. Ltd. · Singapore',
-    period: 'Mar 2016 – Feb 2018',
+    period: 'Apr 2016 – Feb 2018',
     bullets: [
       'Developed an enterprise e-signature platform (E-Sign!) for GIC (Government of Singapore Investment Corporation), integrating DocuSign APIs with the existing e-Flow workflow built on C#, ASP.NET MVC5.',
       'Integrated K2 workflow engine, SharePoint EDMS, SMTP, and Active Directory services, with Centera WORM storage for compliance-grade document security and retention.',
